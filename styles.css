@@ -1,0 +1,625 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&display=swap');
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+font-family: 'Cairo', sans-serif;
+font-weight: 600;
+
+}
+
+body {
+  background-color: rgb(255, 255, 255);
+  
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin: 10px auto;
+padding: 0 0.5rem;
+max-width: 1300px;
+}
+.naveg ul{
+display: flex;
+list-style-type: none;
+gap: 2rem;
+width: 100%;
+}
+
+nav a{
+text-decoration: none;
+color: rgb(0, 0, 0);;
+font-size: medium;
+}
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+    color: black; 
+}
+hr{
+opacity: 10%;
+}
+.about {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin: 10px auto;
+max-width: 1300px;
+gap: 10rem;
+padding-top: 50px;
+flex-direction: row-reverse;
+}
+.about-text {
+    flex-basis: 50%; 
+    text-align: right; 
+    padding: 20px;
+}
+
+.about-text h1 {
+    font-size: 3rem; 
+    font-weight: 700; 
+    color: #A28134; 
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.8; 
+    margin-bottom: 30px;
+}
+
+/* تنسيق الزر "سجل الآن" */
+.register-btn {
+    display: inline-block;
+    background-color: #A48132; /* لون ذهبي مستوحى من الشعار */
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.register-btn:hover {
+    background-color: #b8923a; 
+}
+
+/* تنسيق الصورة */
+.about-img {
+    flex-basis: 40%; /* الصورة تأخذ 40% من المساحة */
+    max-width: 350px; /* تحديد أقصى عرض للصورة */
+    height: auto;
+    border-radius: 10px;
+    direction: rtl;
+}
+.courses {
+    margin: 50px auto;
+    padding: 20px 0;
+    max-width: 1300px;
+    padding-top: 100px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 40px;
+    border-bottom: 3px solid #A28134; /* <--- اللون الجديد */
+    display: block;
+    padding-bottom: 10px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* تنسيق الشبكة (Grid) */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 30px;
+    padding: 0 1rem;
+}
+
+/* تنسيق بطاقة الدورة الواحدة */
+.course-card {
+    background-color: #ffffff;
+    border: 1px solid #eee;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.course-card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    transform: translateY(-3px);
+}
+
+/* تنسيق الصورة */
+.course-image {
+   width: 100%;
+    /* تم حذف الارتفاع الثابت (height: 180px;) */
+    /* تغيير object-fit إلى contain */
+    object-fit: contain; /* <--- التعديل: لضمان ظهور الصورة كاملة */
+    padding: 10px; /* إضافة مساحة داخلية لتبدو الصورة داخل البطاقة */
+    border-bottom: 1px solid #ddd;
+}
+
+.course-title {
+    font-size: 1.3rem;
+    color: #333;
+    padding: 15px 15px 10px;
+    font-weight: 700;
+}
+
+/* تفاصيل الدورة (المدة، المكان، الرسوم) */
+.course-details {
+    padding: 0 15px 15px;
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px;
+}
+
+.detail-item {
+    font-size: 0.9rem;
+    color: #666;
+    background-color: #f0f0f0;
+    padding: 5px 10px;
+    font-weight: 600;
+}
+
+/* زر "شاهد التفاصيل" */
+.course-btn {
+    display: block;
+    text-align: center;
+    background-color: #A28134; /* <--- اللون الجديد */
+    color: white;
+    padding: 12px 15px;
+    text-decoration: none;
+    border-radius: 0; 
+    font-weight: 700;
+    transition: background-color 0.3s;
+    margin-top: auto; 
+}
+
+.course-btn:hover {
+    background-color: #8C6F2A; /* <--- لون التفاعل الجديد */
+}
+/* -------------------------------------- */
+/* تنسيق الفوتر (Footer) المتوافق مع الهيدر */
+/* -------------------------------------- */
+
+#footer {
+    background-color: white; /* <--- لون خلفية الهيدر */
+    color: #333; /* لون نص داكن */
+    padding-top: 40px;
+    font-size: 0.95rem;
+    border-top: 2px solid #ddd; /* إضافة حد علوي خفيف لتمييزه */
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around; 
+    align-items: flex-start;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 1rem 40px;
+    gap: 40px;
+    text-align: right;
+}
+
+.footer-contact, .footer-links {
+    flex-basis: 40%; 
+    min-width: 250px;
+}
+
+#footer h4 {
+    font-size: 1.2rem;
+    color: #A28134; /* اللون الذهبي الثابت */
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+/* تنسيق معلومات الاتصال */
+.footer-contact .info-item {
+    margin-bottom: 15px;
+}
+
+.footer-contact .info-item p:first-child {
+    font-weight: 700;
+    color: #333; /* لون داكن */
+    margin-bottom: 3px;
+}
+.footer-contact .info-item p:last-child {
+    color: #666; /* لون نص عادي */
+}
+
+/* تنسيق الروابط السريعة */
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+    color: #333; /* لون داكن */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+    color: #A28134; 
+}
+
+
+/* حقوق النشر */
+.footer-bottom {
+    text-align: center;
+    padding: 20px 1rem;
+    background-color: #A28134; /* خلفية رمادية فاتحة لتمييز شريط حقوق النشر */
+    color: #ffffff;
+    border-top: 1px solid #ddd;
+}
+.partnerships {
+    margin: 80px auto;
+    padding: 20px 0;
+    max-width: 1300px;
+    position: relative; /* لإحاطة أزرار التحكم */
+}
+
+/* تنسيق عنوان القسم */
+.partnerships .section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 50px;
+    border-bottom: 3px solid #A28134; 
+    display: block;
+    padding-bottom: 10px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* حاوية السلايدر (التي تخفي المحتوى الزائد) */
+.partnership-container {
+    overflow-x: scroll; /* <--- يتيح سحب الصور يدوياً */
+    -ms-overflow-style: none; /* إخفاء شريط التمرير في IE و Edge */
+    scrollbar-width: none; /* إخفاء شريط التمرير في Firefox */
+    width: 90%;
+    margin: 0 auto;
+    scroll-behavior: smooth; /* لجعل التمرير ناعماً عند استخدام الأزرار */
+    /* خاصية التوقف عند نهاية الشريحة - تجعل السحب أكثر سلاسة */
+    scroll-snap-type: x mandatory; 
+}
+
+/* إخفاء شريط التمرير في WebKit (Chrome, Safari) */
+.partnership-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* شريط الصور المتحرك (Flexbox) */
+.partnership-track {
+    display: flex;
+    gap: 30px; 
+}
+
+.partner-slide {
+    /* كل شريحة تأخذ جزءاً متساوياً من العرض */
+    flex-shrink: 0;
+    width: 250px; /* <--- عرض الشريحة الواحدة */
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* لجعل الشريط يتوقف عند بداية كل شريحة */
+    scroll-snap-align: start; 
+}
+
+.partner-slide img {
+    max-width: 90%; 
+    max-height: 100%;
+    object-fit: contain;
+    transition: all 0.3s ease;
+}
+
+.slider-controls {
+    position: absolute;
+    top: 50%; /* توسيط عمودي */
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    max-width: 1300px;
+    pointer-events: none; /* لجعل الأزرار لا تعترض طريق النقر على الروابط في الخلفية */
+}
+
+.slider-btn {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+    color: #A28134; 
+    font-size: 30px;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 50%;
+    transition: background-color 0.3s, color 0.3s;
+    pointer-events: all; /* إعادة تفعيل التفاعل للأزرار فقط */
+}
+
+.slider-btn:hover {
+    background-color: #A28134;
+    color: white;
+}
+
+.prev-btn {
+    right: 5%; /* يمين الشاشة */
+}
+
+.next-btn {
+    left: 5%; /* يسار الشاشة */
+}
+.modal {
+    display: none; /* إخفاء النافذة افتراضياً */
+    position: fixed; 
+    z-index: 1000; /* لتكون فوق كل عناصر الصفحة */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7); /* خلفية داكنة شفافة */
+    padding-top: 60px;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto; /* 5% من الأعلى و توسيط أفقي */
+    padding: 30px;
+    border: 1px solid #888;
+    width: 90%; 
+    max-width: 500px; /* تحديد أقصى عرض للنافذة */
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    position: relative;
+    text-align: right;
+}
+
+.modal-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.modal-logo {
+    width: 80px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.modal-header h2 {
+    color: #A28134; /* اللون الذهبي */
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.modal-instruction {
+    color: #555;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+/* زر الإغلاق */
+.close-btn {
+    color: #aaa;
+    float: left; /* وضع الزر في اليسار (أعلى اليمين في واجهة RTL) */
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    left: 20px;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* حقول النموذج */
+#verification-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 700;
+    color: #333;
+}
+
+#certificate-number {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: 'Cairo', sans-serif;
+    text-align: right;
+}
+
+.verify-btn {
+    background-color: #A28134; 
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.verify-btn:hover {
+    background-color: #8C6F2A;
+}
+
+/* رسالة النتيجة */
+.result-message {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: 700;
+    text-align: center;
+    min-height: 20px; /* لضمان عدم اهتزاز العناصر عند ظهور الرسالة */
+}
+
+.result-message.success {
+    background-color: #e6ffe6;
+    color: #008000;
+    border: 1px solid #008000;
+}
+
+.result-message.error {
+    background-color: #ffe6e6;
+    color: #ff0000;
+    border: 1px solid #ff0000;
+}
+@media (max-width: 768px) {
+    
+    header {
+        flex-direction: column; 
+        align-items: flex-start; 
+        padding: 10px 1rem; 
+    }
+    
+    .menu-toggle {
+        display: block;
+        align-self: flex-end; 
+        margin-top: -85px; 
+    }
+
+    .naveg {
+        width: 100%; 
+    }
+
+    .naveg ul {
+        display: none; 
+        flex-direction: column; 
+        gap: 0; 
+        padding: 10px 0;
+    }
+    
+    .naveg ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .naveg ul li a {
+        padding: 10px 15px;
+        display: block; 
+    }
+
+    .naveg ul.open {
+        display: flex;
+    }
+    .about {
+        flex-direction: column;
+        gap: 2rem; /* تقليل المسافة بين العناصر */
+        text-align: center;
+    }
+    
+    .about-text, .about-img {
+        flex-basis: 100%; /* جعل كل عنصر يأخذ العرض الكامل */
+        padding: 0 1rem;
+    }
+
+    .about-text h1 {
+        font-size: 2rem; /* تصغير العنوان ليتناسب مع الجوال */
+    }
+
+    .about-text {
+        order: 2; /* وضع النص تحت الصورة (يمكن عكسه حسب الرغبة) */
+        text-align: center; /
+    }
+    
+    .about-img {
+        order: 1; /* وضع الصورة في الأعلى */
+        margin-top: 20px;
+    }
+    
+    .about-text p {
+        text-align: center;
+    }
+   .partner-slide {
+        width: 150px; /* تصغير عرض الشريحة على الجوال */
+        height: 80px;
+    }
+    .partnerships {
+        margin: 50px auto;
+    }
+    .slider-btn {
+        font-size: 20px;
+        padding: 5px 10px;
+    }
+    .prev-btn {
+        right: 1%; 
+    }
+    .next-btn {
+        left: 1%;
+    }
+}
+ .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center; 
+    }
+    
+    .footer-contact, .footer-links {
+        flex-basis: 100%;
+        min-width: auto;
+        width: 100%;
+        padding: 0 20px;
+    }
+    
+    .footer-links ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .social-links {
+        justify-content: center; 
+    }
+
+@media (max-width: 600px) {
+    .course-grid {
+        grid-template-columns: 1fr; 
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+}

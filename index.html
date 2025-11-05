@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="styles.css" />
+<title> غرفة المخواة - التدريب</title>
+<link rel="icon" type="image/png" href="الغرفة التجارية بالمخواة.webp">
+</head>
+<body>
+<header>
+<img src="الغرفة التجارية بالمخواة.webp" alt="شعار الغرفة" style="width: auto; height: 115px;"/>
+<button class="menu-toggle" aria-expanded="false" aria-controls="main-menu">
+        ☰
+    </button>
+  <nav class="naveg">
+  <ul id="main-menu" class="nav-list">
+    <li><a href="#footer">اتصل بنا</a></li>
+    <li><a href="#partners"> الشراكات المهنية</a></li>
+    <li><a href="#cheek">التحقق من الشهادة</a></li>
+    <li><a href="#coures">الدورات التدريبية</a></li>
+    <li><a href="#about">نبذة عنا</a></li>
+
+  </ul>
+  </nav>
+</header> 
+<hr/>
+<hr/>
+<section class="about" id="about">
+    
+    <div class="about-text">
+        <h1>غرفة المخواة - التدريب</h1>
+        
+        <p>
+            تلتزم غرفة المخواة بتطوير الكفاءات الوطنية عبر تقديم دورات تدريبية متخصصة ومعتمدة. نهدف إلى سد الفجوة بين متطلبات سوق العمل والمهارات المتاحة، لتمكين رواد الأعمال والباحثين عن عمل من تحقيق أهدافهم المهنية والمساهمة الفعالة في التنمية الاقتصادية للمنطقة.
+        </p>
+  
+        <a href="#coures" class="register-btn">سجل الآن</a>
+    </div>
+    <img class="about-img" src="الغرفة التجارية بالمخواة.webp" alt="شعار الغرفة التجارية بالمخواة" />
+</section>
+</section>
+<section class="courses" id="coures">
+    <h2 class="section-title">دوراتنا التدريبية</h2>
+    
+    <div class="course-grid">
+        
+        <div class="course-card">
+            <img src="الغرفة التجارية بالمخواة.webp" alt="صورة دورة إدارة المشاريع" class="course-image"> 
+            <h3 class="course-title">إدارة المشاريع الاحترافية (PMP)</h3>
+            <div class="course-details">
+                <span class="detail-item"> 5 أيام</span>
+                <span class="detail-item"> قاعة التدريب</span>
+                <span class="detail-item"> 1500 ريال</span>
+            </div>
+            <a href="course-details.php?id=1" class="course-btn">شاهد التفاصيل</a>
+        </div>
+
+        <div class="course-card">
+            <img src="placeholder-marketing.webp" alt="صورة دورة التسويق الرقمي" class="course-image"> 
+            <h3 class="course-title">مهارات التسويق الرقمي الحديث</h3>
+            <div class="course-details">
+                <span class="detail-item"> 3 أيام</span>
+                <span class="detail-item"> أونلاين</span>
+                <span class="detail-item"> 950 ريال</span>
+            </div>
+            <a href="course-details.php?id=2" class="course-btn">شاهد التفاصيل</a>
+        </div>
+
+        <div class="course-card">
+            <img src="placeholder-finance.webp" alt="صورة دورة التحليل المالي" class="course-image"> 
+            <h3 class="course-title">التحليل المالي لرواد الأعمال</h3>
+            <div class="course-details">
+                <span class="detail-item"> 4 أيام</span>
+                <span class="detail-item"> قاعة التدريب</span>
+                <span class="detail-item"> 1200 ريال</span>
+            </div>
+            <a href="course-details.php?id=3" class="course-btn">شاهد التفاصيل</a>
+        </div>
+        
+    </div>
+</section>
+<div id="verification-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div class="modal-header">
+            <img src="الغرفة التجارية بالمخواة.webp" alt="شعار الغرفة" class="modal-logo">
+            <h2>التحقق من الشهادة</h2>
+        </div>
+        
+        <p class="modal-instruction">الرجاء إدخال الرقم التسلسلي للشهادة للتحقق من صحتها.</p>
+
+        <form id="verification-form">
+            <div class="form-group">
+                <label for="certificate-number">الرقم التسلسلي:</label>
+                <input type="text" id="certificate-number" name="certificate-number" placeholder="مثال: MCH-2025-001" required>
+            </div>
+            <button type="submit" class="verify-btn">تحقق الآن</button>
+        </form>
+
+        <div id="verification-result" class="result-message">
+            </div>
+    </div>
+</div>
+<section class="partnerships" id="partners">
+    <h2 class="section-title">شراكاتنا المهنية</h2>
+    
+    <div class="slider-controls">
+        <button class="slider-btn prev-btn" aria-label="السابق">❮</button>
+        <button class="slider-btn next-btn" aria-label="التالي">❯</button>
+    </div>
+
+    <div class="partnership-container">
+        <div class="partnership-track">
+            <div class="partner-slide">
+                <img src="الغرفة التجارية بالمخواة.webp" alt="شعار الشريك 1">
+            </div>
+            <div class="partner-slide">
+                <img src="partners/partner2.webp" alt="شعار الشريك 2">
+            </div>
+            <div class="partner-slide">
+                <img src="partners/partner3.webp" alt="شعار الشريك 3">
+            </div>
+            <div class="partner-slide">
+                <img src="partners/partner4.webp" alt="شعار الشريك 4">
+            </div>
+            <div class="partner-slide">
+                <img src="partners/partner5.webp" alt="شعار الشريك 5">
+            </div>
+            </div>
+    </div>
+</section>
+<footer id="footer">
+    <div class="footer-container">
+        
+        <div class="footer-contact">
+            <h4>اتصل بنا</h4>
+            <div class="info-item">
+                <p> الهاتف:</p>
+                <p>+966 17 721 XXXX</p>
+            </div>
+            <div class="info-item">
+                <p> البريد الإلكتروني:</p>
+                <p>training@almikhwachamber.org</p>
+            </div>
+            
+            <div class="info-item">
+                <p> جوال / واتساب:</p>
+                <p>+966 50 XXX XXXX</p>
+            </div>
+
+            
+        </div>
+
+        <div class="footer-links">
+            <h4>روابط سريعة</h4>
+            <ul>
+                <li><a href="#about">نبذة عنا</a></li>
+                <li><a href="#coures">الدورات التدريبية</a></li>
+                <li><a href="#cheek">التحقق من الشهادة</a></li>
+                <li><a href="#footer">اتصل بنا</a></li>
+            </ul>
+        </div>
+        
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 غرفة المخواة - جميع الحقوق محفوظة.</p>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
